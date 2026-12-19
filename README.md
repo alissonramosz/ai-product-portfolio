@@ -8,20 +8,20 @@ This collection brings together independently operated products, a partner-built
 
 ## Products
 
-| Project | What it does | My role | Current stage |
-| --- | --- | --- | --- |
-| [TTSELEVEN](https://github.com/alissonramosz/ttseleven-case-study) | Speech generation, asynchronous jobs, customer credits and audio history | Owner, developer and operator | Live; marketplace sales |
-| [Flowork](https://github.com/alissonramosz/flowork-case-study) | Real-estate CRM, properties, appointments, negotiations, contracts and AI-assisted service | Product-development partner and full-stack builder | Pilot at Imobgreen (partner's agency); pre-commercial |
+| Project | What it does | My role | Current stage | Official links |
+| --- | --- | --- | --- | --- |
+| [TTSELEVEN](https://github.com/alissonramosz/ttseleven-case-study) | A text-to-speech studio: 17,000+ voices, voice cloning, an API and usage-based credits | Owner, developer and operator | Live; credits sold through marketplaces | [Website](https://ttseleven-site.vercel.app/en) · [App](https://ttseleven.vercel.app) |
+| [Flowork](https://github.com/alissonramosz/flowork-case-study) | A CRM with built-in AI for real-estate agencies: leads, conversations, catalog, visits, proposals, contracts and the agency's website | Product-development partner and full-stack builder | Pilot at Imobgreen (partner's agency); pre-commercial | [Website](https://flowork.app.br) (Portuguese) · [Sign in](https://flowork.app.br/entrar) |
 
 ## Client applications
 
 | Project | Delivery | Open the project |
 | --- | --- | --- |
 | [Temple of Earth and Star](https://github.com/alissonramosz/temple-earth-and-star-case-study) | Service platform, CMS, blog, customer area, booking workflows and birth-chart calculation | [Live website](https://www.templeearthstar.com) |
-| [Travessia do Sol](https://github.com/alissonramosz/travessia-do-sol-case-study) | Retreat-house website in EN/FR/PT, interactive stay planner and a CMS for retreats, testimonials and photos | [Delivered site preview](https://preview.travessiadosol.com) |
-| [Déborah Pirata](https://github.com/alissonramosz/deborah-pirata-case-study) | Artist portfolio in EN/PT/FR with responsive design and motion | [Live portfolio](https://deborah-pirata.vercel.app) |
+| [Travessia do Sol](https://github.com/alissonramosz/travessia-do-sol-case-study) | Retreat-house website in EN/FR/PT, interactive stay planner and a CMS for retreats, testimonials and photos | [Live website](https://www.travessiadosol.com) |
+| [Déborah Pirata](https://github.com/alissonramosz/deborah-pirata-case-study) | Artist portfolio in EN/PT/FR with responsive design and motion | Captures only for now |
 
-TTSELEVEN and Flowork link to their real application entry points from their cases; operational features require an account. Travessia's link is the delivered preview, not the previous website still on its main domain.
+The TTSELEVEN and Flowork cases link to each product's official website and real sign-in; operational features require an account. Déborah Pirata's site is not linked while its public address is being confirmed.
 
 ## Recurring product decisions
 
@@ -36,7 +36,7 @@ Not every project needs AI. The client applications also document frontend, CMS 
 
 | Project | Interface | Backend and data | Domain-specific work |
 | --- | --- | --- | --- |
-| TTSELEVEN | React, JavaScript, Vite | Node.js, Express, PostgreSQL, Sequelize, object storage | Speech-service integration, generation jobs and customer credits |
+| TTSELEVEN | React, JavaScript, Vite | Node.js, Express, PostgreSQL, Sequelize, object storage | Speech-service integration, generation jobs, voice catalog and cloning, API and customer credits |
 | Flowork | TypeScript, React, Vite | Node.js, Express, PostgreSQL, external APIs | Connected agency workflows and AI-assisted service |
 | Temple of Earth and Star | TypeScript, Next.js, React | Supabase, PostgreSQL, SQL, Stripe | CMS, bookings, customer area and chart calculation |
 | Travessia do Sol | TypeScript, Next.js, React | Supabase, PostgreSQL, SQL, object storage | Multilingual CMS, media processing and stay planning |
